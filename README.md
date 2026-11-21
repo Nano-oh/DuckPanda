@@ -2,7 +2,7 @@
 Initial Description (Jeo)
 >PyDuck or we can call it so "DuckReport" is an object-oriented data science library inspired by rubber duck debugging. Import .ipynb or .py files, explain your code, and get a duck Score evaluating how accurately your explanation matches your code's actual logic
 
-[![Python](https://img.shields.io/badge/python-3.?%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.15%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/pypi-pyduck-orange.svg)](https://pypi.org/)
 
