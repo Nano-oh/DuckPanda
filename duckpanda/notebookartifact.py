@@ -173,7 +173,7 @@ with open("sample.ipynb", "w", encoding="utf-8") as file:
 
 print("Sample notebook made!")
 
-from notebookartifact import NotebookArtifact
+from duckpanda.notebookartifact import NotebookArtifact
 
 notebook = NotebookArtifact("sample.ipynb")
 operations = notebook.parse_operations()
