@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 
 class CodeArtifact(ABC):
-    """Abstract base class representing a data science code file(.py) or notebook(.ipynb)."""
+    """Abstract base class representing a data science code file (.py) or notebook (.ipynb)."""
     
     def __init__(self, filepath: str) -> None:
         self._filepath = ""
