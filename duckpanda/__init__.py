@@ -1,4 +1,4 @@
-"""DuckPanda: Rubber-duck explanation scorere (1-100) for pandas code."""
+"""DuckPanda: Rubber-duck explanation scorer (1-100) for pandas code."""
 
 from .codeartifact import CodeArtifact
 from .evaluation import DuckEvaluation
