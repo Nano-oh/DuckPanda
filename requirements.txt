@@ -1,1 +1,5 @@
-
+# DuckPanda has no runtime dependencies (Python standard library only).
+# The lines below are optional tools for running the demo and publishing.
+jupyter
+build
+twine

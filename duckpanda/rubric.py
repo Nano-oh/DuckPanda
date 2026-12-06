@@ -10,6 +10,27 @@ from .evaluation import DuckEvaluation
 if TYPE_CHECKING:
     from .codeartifact import CodeArtifact
 
+# Each pandas operation maps to the plain-English terms that show a student explained it.
+OPERATION_KEYWORDS: dict[str, list[str]] = {
+    "read_csv": ["read_csv", "csv", "load"],
+    "read_excel": ["read_excel", "excel"],
+    "read_json": ["read_json", "json"],
+    "dropna": ["dropna", "remove rows", "removes rows", "drop rows", "drops rows"],
+    "fillna": ["fillna", "fill", "impute", "replace missing"],
+    "drop_duplicates": ["drop_duplicates", "duplicate", "repeated"],
+    "duplicated": ["duplicated"],
+    "replace": ["replace"],
+    "drop": ["drop column", "drops column", "remove column", "removes column"],
+    "rename": ["rename"],
+    "astype": ["astype", "data type", "dtype", "convert"],
+    "isna": ["isna", "isnull"],
+    "notna": ["notna", "notnull"],
+    "groupby": ["groupby", "group", "aggregate"],
+    "merge": ["merge", "join", "combine"],
+    "sort_values": ["sort_values", "sort"],
+    "reset_index": ["reset_index", "reset", "index"],
+}
+
 
 @dataclass
 class DuckRubric:
@@ -37,8 +58,8 @@ class DuckRubric:
         missing_ops: list[str] = []
 
         for op in ops:
-            tokens = [part for part in op.replace("_", " ").split() if len(part) > 2]
-            if any(token in cleaned_explanation for token in tokens):
+            terms = OPERATION_KEYWORDS.get(op, [op, op.replace("_", " ")])
+            if any(term in cleaned_explanation for term in terms):
                 covered_ops.append(op)
             else:
                 missing_ops.append(op)

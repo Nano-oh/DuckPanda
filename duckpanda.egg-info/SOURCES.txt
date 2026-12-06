@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+duckpanda/__init__.py
+duckpanda/codeartifact.py
+duckpanda/evaluation.py
+duckpanda/notebookartifact.py
+duckpanda/operations.py
+duckpanda/rubric.py
+duckpanda/scriptartifact.py
+duckpanda/utils.py
+duckpanda.egg-info/PKG-INFO
+duckpanda.egg-info/SOURCES.txt
+duckpanda.egg-info/dependency_links.txt
+duckpanda.egg-info/top_level.txt

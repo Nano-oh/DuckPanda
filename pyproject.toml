@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duckpanda"
+version = "0.1.0"
+description = "Rubber-duck explanation scorer (1-100) for pandas data-cleaning code in .py and .ipynb files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Your Team Name" }]
+keywords = ["pandas", "data-cleaning", "education", "rubber-duck", "jupyter"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Education",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/YOUR-USERNAME/duckpanda"
+
+[tool.setuptools.packages.find]
+include = ["duckpanda*"]
