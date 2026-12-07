@@ -1,2 +1,28 @@
-﻿__pycache__/
+# Byte-compiled / cache files
+__pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Packaging / build / distribution artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Editors & OS files
+.vscode/
+.DS_Store
+Thumbs.db
