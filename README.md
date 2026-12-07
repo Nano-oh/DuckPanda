@@ -66,5 +66,4 @@ classDiagram
 
     DuckEvaluation --> CodeArtifact : has-a
     DuckEvaluation --> DuckRubric : has-a
-thankyou sa work I'll be working my ass off unya
-Sent 11h ago
+    
