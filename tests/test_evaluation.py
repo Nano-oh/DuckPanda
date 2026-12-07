@@ -68,3 +68,27 @@ def test_comparing_with_other_types(make_eval):
     assert (make_eval(50) == 50) is False
     with pytest.raises(TypeError):
         make_eval(50) < 50
+
+
+@pytest.mark.parametrize("bad_score", [0, -5, 101, 1000])
+def test_score_outside_1_to_100_is_rejected(make_eval, bad_score):
+    with pytest.raises(ValueError):
+        make_eval(bad_score)
+
+
+def test_explanation_property_is_trimmed_and_read_only(script_file):
+    artifact = ScriptArtifact(str(script_file))
+    evaluation = DuckEvaluation(artifact, DuckRubric(), "  hello duck  ", 50)
+    assert evaluation.explanation == "hello duck"
+    with pytest.raises(AttributeError):
+        evaluation.explanation = "changed"
+
+
+def test_none_explanation_becomes_empty_string(script_file):
+    artifact = ScriptArtifact(str(script_file))
+    assert DuckEvaluation(artifact, DuckRubric(), None, 10).explanation == ""
+
+
+def test_duck_tier_property_matches_summary(make_eval):
+    evaluation = make_eval(75)
+    assert evaluation.duck_tier == evaluation.summary()["duck_tier"] == "🦆🦆"
