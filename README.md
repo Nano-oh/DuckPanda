@@ -11,46 +11,60 @@ Scores student explanations of pandas data-cleaning code from 1 to 100 and flags
 classDiagram
     class CodeArtifact {
         <<abstract>>
-        # _filepath : str
-        # _source_code : str
-        + filepath : str
-        + source_code : str
-        # _read_raw_content() str
-        + parse_operations()* list~str~
+        -_filepath: str
+        -_source_code: str
+        +filepath: str (property + setter)
+        +source_code: str (read-only property)
+        #_read_raw_content() str
+        +parse_operations()* list~str~
     }
 
     class ScriptArtifact {
-        + parse_operations() list~str~
+        +parse_operations() list~str~
     }
 
     class NotebookArtifact {
-        + parse_operations() list~str~
+        +parse_operations() list~str~
+        -_get_code_cells() str
     }
 
     class DuckRubric {
-        # _operation_keywords : dict
-        # _max_score : int
-        + max_score : int
-        + score_explanation(operations, explanation) int
-        + get_missing_operations(operations, explanation) list~str~
+        <<dataclass>>
+        +min_words_per_op: int = 4
+        +OPERATION_KEYWORDS: dict
+        +evaluate(artifact, explanation) DuckEvaluation
     }
 
     class DuckEvaluation {
-        # _artifact : CodeArtifact
-        # _rubric : DuckRubric
-        # _explanation : str
-        # _duck_score : int
-        # _missing_ops : list~str~
-        + duck_score : int
-        + missing_ops : list~str~
-        + summary() dict
-        + __repr__() str
-        + __str__() str
-        + __eq__(other) bool
-        + __lt__(other) bool
+        <<total_ordering>>
+        -_artifact: CodeArtifact
+        -_rubric: DuckRubric
+        -_explanation: str
+        -_duck_score: int
+        -_missing_ops: list~str~
+        +duck_score: int (read-only)
+        +missing_ops: list~str~ (read-only)
+        +summary() dict
+        -_duck_tier() str
+        +__repr__()
+        +__str__()
+        +__eq__()
+        +__lt__()
+    }
+
+    class utils_and_operations {
+        <<module>>
+        +load_artifact(path) CodeArtifact
+        +extract_pandas_calls(code, ops)
     }
 
     CodeArtifact <|-- ScriptArtifact
     CodeArtifact <|-- NotebookArtifact
-    DuckEvaluation *-- CodeArtifact : uses
-    DuckEvaluation *-- DuckRubric : uses
+
+    DuckRubric ..> CodeArtifact : uses
+    DuckRubric ..> DuckEvaluation : creates
+
+    DuckEvaluation --> CodeArtifact : has-a
+    DuckEvaluation --> DuckRubric : has-a
+thankyou sa work I'll be working my ass off unya
+Sent 11h ago
