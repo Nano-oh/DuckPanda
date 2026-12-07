@@ -34,7 +34,7 @@ cd duckpanda
 python -m pip install -e .
 ```
 
-DuckPanda needs Python 3.9 or newer and has **no third-party dependencies**: it only reads and parses code, so pandas does not need to be installed.
+DuckPanda requires Python 3.9 or newer and uses only the Python standard library—it has no external runtime dependencies, so pandas does not need to be installed.   
 
 ## Quick start
 
