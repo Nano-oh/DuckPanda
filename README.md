@@ -109,47 +109,61 @@ The score is always between 1 and 100 and maps to a duck tier:
 classDiagram
     class CodeArtifact {
         <<abstract>>
-        -str _filepath
-        -str _source_code
-        +str filepath
-        +str source_code
+        -_filepath: str
+        -_source_code: str
+        +filepath: str (property + setter)
+        +source_code: str (read-only property)
         #_read_raw_content() str
         +parse_operations()* list~str~
     }
+
     class ScriptArtifact {
         +parse_operations() list~str~
     }
+
     class NotebookArtifact {
         +parse_operations() list~str~
         -_get_code_cells() str
     }
+
     class DuckRubric {
         <<dataclass>>
-        +int min_words_per_op
+        +min_words_per_op: int = 4
+        +OPERATION_KEYWORDS: dict
         +evaluate(artifact, explanation) DuckEvaluation
     }
+
     class DuckEvaluation {
-        -CodeArtifact _artifact
-        -DuckRubric _rubric
-        -str _explanation
-        -int _duck_score
-        -list~str~ _missing_ops
-        +int duck_score
-        +list~str~ missing_ops
+        <<total_ordering>>
+        -_artifact: CodeArtifact
+        -_rubric: DuckRubric
+        -_explanation: str
+        -_duck_score: int
+        -_missing_ops: list~str~
+        +duck_score: int (read-only)
+        +missing_ops: list~str~ (read-only)
         +summary() dict
         -_duck_tier() str
-        +__repr__() str
-        +__str__() str
-        +__eq__(other) bool
-        +__lt__(other) bool
+        +__repr__()
+        +__str__()
+        +__eq__()
+        +__lt__()
     }
+
+    class utils_and_operations {
+        <<module>>
+        +load_artifact(path) CodeArtifact
+        +extract_pandas_calls(code, ops)
+    }
+
     CodeArtifact <|-- ScriptArtifact
     CodeArtifact <|-- NotebookArtifact
-    DuckEvaluation --> CodeArtifact : has-a
-    DuckEvaluation --> DuckRubric : has-a
+
     DuckRubric ..> CodeArtifact : uses
     DuckRubric ..> DuckEvaluation : creates
-```
+
+    DuckEvaluation --> CodeArtifact : has-a
+    DuckEvaluation --> DuckRubric : has-a
 
 ## Project structure
 
