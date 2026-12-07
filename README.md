@@ -3,7 +3,7 @@ Initial Description (Jeo)
 Scores student explanations of pandas data-cleaning code from 1 to 100 and flags missed operations. 
 - an object-oriented data science library inspired by rubber duck debugging. Import .ipynb or .py files, explain your code, and get a duck Score evaluating how accurately your explanation matches your code's actual logic
 
-[![Python](https://img.shields.io/badge/python-3.14%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.13%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 # UML Diagram
