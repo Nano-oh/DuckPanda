@@ -1,6 +1,6 @@
 """Evaluation result model and score comparison for rubber-duck explanations."""
 
-from __future__ import annotations
+from _future_ import annotations
 
 from functools import total_ordering
 from typing import TYPE_CHECKING, Any
@@ -24,7 +24,7 @@ class DuckEvaluation:
     ) -> None:
         self._artifact = artifact
         self._rubric = rubric
-        self._explanation = explanation.strip()
+        self._explanation = (explanation or "").strip()
         self._duck_score = int(duck_score)
         self._missing_ops = list(missing_ops) if missing_ops is not None else []
 
