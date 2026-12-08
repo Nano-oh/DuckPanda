@@ -3,9 +3,9 @@
 **A rubber-duck explanation scorer for pandas data-cleaning code.**
 DuckPanda reads a Python script or Jupyter notebook, checks a student's written explanation against the pandas operations in the code, scores it from **1 to 100**, and lists the operations the student **missed**.
 
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Tests](https://img.shields.io/badge/tests-pytest-brightgreen)
+[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/release/python-390/)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/Nano-oh/DuckPanda/blob/main/LICENSE)
+[![Tests](https://img.shields.io/badge/tests-pytest-green)](https://github.com/Nano-oh/DuckPanda/tree/main/tests)
 [![DuckPD Pypi](https://img.shields.io/pypi/v/duckpanda?label=DuckPD%20Pypi&color=orange)](https://pypi.org/project/duckpanda/)
 
 ## Why DuckPanda?
