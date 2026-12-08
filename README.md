@@ -6,6 +6,7 @@ DuckPanda reads a Python script or Jupyter notebook, checks a student's written 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Tests](https://img.shields.io/badge/tests-pytest-brightgreen)
+[![DuckPD Pypi](https://img.shields.io/pypi/v/duckpanda?label=DuckPD%20Pypi&color=orange)](https://pypi.org/project/duckpanda/)
 
 ## Why DuckPanda?
 
@@ -23,14 +24,14 @@ DuckPanda reads a Python script or Jupyter notebook, checks a student's written 
 ## Installation
 
 ```bash
-pip install duckpanda
+pip install duckpanda==0.1.0
 ```
 
 To work on the project itself, clone the repository and install it in editable mode:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/duckpanda.git
-cd duckpanda
+git clone https://github.com/Nano-oh/DuckPanda
+cd DuckPanda
 python -m pip install -e .
 ```
 
