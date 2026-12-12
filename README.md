@@ -1,3 +1,19 @@
+![Slide 1](./assets/1.jpg)
+
+![Slide 2](./assets/2.jpg)
+
+![Slide 3](./assets/3.jpg)
+
+![Slide 4](./assets/4.jpg)
+
+![Slide 5](./assets/5.jpg)
+
+![Slide 6](./assets/6.jpg)
+
+![Slide 7](./assets/7.jpg)
+
+
+
 # DuckPanda 🦆
 
 **A rubber-duck explanation scorer for pandas data-cleaning code.**
