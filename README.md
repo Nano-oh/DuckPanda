@@ -13,7 +13,6 @@
 ![Slide 7](./assets/7.jpg)
 
 
-
 # DuckPanda 🦆
 
 **A rubber-duck explanation scorer for pandas data-cleaning code.**
