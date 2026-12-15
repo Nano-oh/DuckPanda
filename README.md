@@ -180,7 +180,7 @@ classDiagram
 
 ```
 duckpanda/
-├── duckpanda/
+├── src/duckpanda
 │   ├── __init__.py
 │   ├── codeartifact.py       # CodeArtifact (abstract base class)
 │   ├── scriptartifact.py     # ScriptArtifact (.py files)
@@ -189,9 +189,7 @@ duckpanda/
 │   ├── evaluation.py         # DuckEvaluation (result and comparison)
 │   ├── operations.py         # shared list of pandas operations and extractor
 │   └── utils.py              # load_artifact() helper
-├── demos/
-│   ├── demo.py
-│   └── demo.ipynb
+├── demos.ipynb               # a step-by-step notebook using a real student notebook
 ├── sampledata/
 │   └── SLR.ipynb             # sample student notebook
 ├── tests/                    # pytest unit and integration tests
@@ -201,11 +199,6 @@ duckpanda/
 ├── LICENSE
 └── README.md
 ```
-
-## Demos
-
-- `demos/demo.ipynb`: a step-by-step notebook using a real student notebook (`sampledata/SLR.ipynb`).
-- `demos/demo.py`: the same walkthrough as a script. Run it with `python demos/demo.py`.
 
 ## Running the tests
 
