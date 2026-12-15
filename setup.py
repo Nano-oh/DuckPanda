@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="duckpanda",
-    version="0.1.2",
+    version="0.1.3",
     description="Rubber-duck explanation scorer (1-100) for pandas data-cleaning code.",
     author="Danecou James Dablio, Bhoy Jeorge Galario, Johnreck R. Martinez, Shann NJ2 S. Paulin, Juliana Rose Mae A. Rondina",
     packages=find_packages(include=["duckpanda*"]),
