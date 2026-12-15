@@ -1,16 +1,16 @@
-![Slide 1](./assets/1.jpg)
+![Slide 1](./ppt/1.jpg)
 
-![Slide 2](./assets/2.jpg)
+![Slide 2](./ppt/2.jpg)
 
-![Slide 3](./assets/3.jpg)
+![Slide 3](./ppt/3.jpg)
 
-![Slide 4](./assets/4.jpg)
+![Slide 4](./ppt/4.jpg)
 
-![Slide 5](./assets/5.jpg)
+![Slide 5](./ppt/5.jpg)
 
-![Slide 6](./assets/6.jpg)
+![Slide 6](./ppt/6.jpg)
 
-![Slide 7](./assets/7.jpg)
+![Slide 7](./ppt/7.jpg)
 
 
 # DuckPanda 🦆
