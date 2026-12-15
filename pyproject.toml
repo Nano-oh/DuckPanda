@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "duckpanda"
-version = "0.1.1"
+version = "0.1.2"
 description = "Rubber-duck explanation scorer (1-100) for pandas data-cleaning code in .py and .ipynb files."
 readme = "README.md"
 requires-python = ">=3.9"

@@ -39,7 +39,7 @@ DuckPanda reads a Python script or Jupyter notebook, checks a student's written 
 ## Installation
 
 ```bash
-pip install duckpanda==0.1.0
+pip install duckpanda==0.1.2
 ```
 
 To work on the project itself, clone the repository and install it in editable mode:
