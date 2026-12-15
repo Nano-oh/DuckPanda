@@ -2,7 +2,7 @@
 
 import pytest
 
-from duckpanda import DuckEvaluation, DuckRubric, ScriptArtifact
+from duckpanda.duckpanda import DuckEvaluation, DuckRubric, ScriptArtifact
 
 
 @pytest.fixture

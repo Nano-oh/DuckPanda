@@ -5,7 +5,7 @@ import json
 import pytest
 
 from conftest import make_notebook
-from duckpanda import CodeArtifact, NotebookArtifact, ScriptArtifact
+from duckpanda.duckpanda import CodeArtifact, NotebookArtifact, ScriptArtifact
 
 
 # ---------- CodeArtifact (abstract base) ----------

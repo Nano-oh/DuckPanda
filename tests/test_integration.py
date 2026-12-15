@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from duckpanda import DuckRubric, NotebookArtifact, load_artifact
+from duckpanda.duckpanda import DuckRubric, NotebookArtifact, load_artifact
 
 SAMPLE = Path(__file__).resolve().parent.parent / "sampledata" / "SLR.ipynb"
 

@@ -2,7 +2,7 @@
 
 import pytest
 
-from duckpanda import NotebookArtifact, ScriptArtifact, load_artifact
+from duckpanda.duckpanda import NotebookArtifact, ScriptArtifact, load_artifact
 
 
 def test_py_file_loads_as_script(script_file):

@@ -2,7 +2,7 @@
 
 import pytest
 
-from duckpanda import PANDAS_OPERATIONS, extract_pandas_calls
+from duckpanda.duckpanda import PANDAS_OPERATIONS, extract_pandas_calls
 
 
 def test_finds_known_operations_in_order():

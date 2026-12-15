@@ -2,7 +2,7 @@
 
 import pytest
 
-from duckpanda import DuckEvaluation, DuckRubric, ScriptArtifact
+from duckpanda.duckpanda import DuckEvaluation, DuckRubric, ScriptArtifact
 
 FULL = ("read_csv loads the file, dropna removes rows with missing values, "
         "fillna fills the remaining gaps with zero")
