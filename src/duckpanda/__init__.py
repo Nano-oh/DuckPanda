@@ -7,7 +7,7 @@ from .rubric import DuckRubric
 from .scriptartifact import ScriptArtifact
 from .utils import PANDAS_OPERATIONS, extract_pandas_calls, load_artifact
 
-__version__ = "0.1.0"
+__version__ = "0.1.4"
 
 __all__ = [
     "CodeArtifact",
