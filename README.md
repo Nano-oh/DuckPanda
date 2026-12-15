@@ -1,17 +1,16 @@
-![Slide 1](./ppt/1.jpg)
+![Slide 1](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/1.jpg)
 
-![Slide 2](./ppt/2.jpg)
+![Slide 2](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/2.jpg)
 
-![Slide 3](./ppt/3.jpg)
+![Slide 3](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/3.jpg)
 
-![Slide 4](./ppt/4.jpg)
+![Slide 4](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/4.jpg)
 
-![Slide 5](./ppt/5.jpg)
+![Slide 5](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/5.jpg)
 
-![Slide 6](./ppt/6.jpg)
+![Slide 6](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/6.jpg)
 
-![Slide 7](./ppt/7.jpg)
-
+![Slide 7](https://github.com/Nano-oh/DuckPanda/blob/main/ppt/7.jpg)
 
 # DuckPanda 🦆
 
@@ -39,7 +38,7 @@ DuckPanda reads a Python script or Jupyter notebook, checks a student's written 
 ## Installation
 
 ```bash
-pip install duckpanda==0.1.2
+pip install duckpanda
 ```
 
 To work on the project itself, clone the repository and install it in editable mode:
